@@ -18,7 +18,6 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&none>;
-            label = "MOUSE_CLICK";
         };
 
         type_capital_paco: type_capital_paco {
@@ -30,7 +29,6 @@
             wait-ms = <30>;
             tap-ms = <30>;
             bindings = <&kp C &kp A &kp P &kp I &kp T &kp A &kp L &kp N2 &kp LS(P) &kp AT &kp C &kp O &kp N0 &kp N8 &kp N2 &kp N4 &kp N0 &kp N6 &kp N2 &kp N4 &kp ENTER>;
-            label = "pass";
         };
     };
 
